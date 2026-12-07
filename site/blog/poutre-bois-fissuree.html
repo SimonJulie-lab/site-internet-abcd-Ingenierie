@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poutre en bois fissurée : que faire ? — ABCD Ingénierie</title>
+  <link rel="canonical" href="https://www.abcd-ing.fr/blog/poutre-bois-fissuree.html">
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="fee80ad3-228d-4069-9e42-6f5cad8a54b8"></script>
+  <meta name="description" content="Fissure sur une poutre en bois : repères pour la décrire et préparer un examen adapté.">
+  <meta property="og:description" content="Repères pour observer une fissure sur une poutre en bois et préparer les informations utiles.">
+  <meta property="og:type" content="article">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{colors:{ink:'#202326',steel:'#67686A',oak:'#C99358',copper:'#C96B1B',paper:'#F8F7F4'},fontFamily:{sans:['Montserrat','Arial','sans-serif']},letterSpacing:{label:'.16em'}}}}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style type="text/tailwindcss">
+    @layer base {
+      html { scroll-behavior: smooth }
+      body { @apply bg-paper font-sans text-ink antialiased }
+      a { @apply transition-colors duration-200 }
+    }
+    @layer components {
+      .shell { @apply mx-auto max-w-[1440px] px-5 md:px-10 lg:px-16 }
+      .eyebrow { @apply text-[10px] font-semibold uppercase tracking-label text-copper }
+      .button-primary { @apply inline-flex items-center gap-2 bg-copper px-5 py-3 text-[10px] font-semibold uppercase tracking-[.12em] text-white hover:bg-[#a95514] }
+      .lead { @apply max-w-[58ch] text-lg leading-8 text-steel md:text-xl md:leading-9 }
+      .flow { @apply max-w-[68ch] space-y-5 text-base leading-7 text-steel }
+      .rail { @apply grid gap-6 md:grid-cols-12 md:gap-10 }
+      .rail-head { @apply md:col-span-4 }
+      .rail-body { @apply md:col-span-7 md:col-start-6 }
+      .callout { @apply border-l-4 border-copper bg-white p-5 md:p-6 }
+      .checklist { @apply space-y-3 }
+      .checklist > li { @apply relative pl-6 text-base leading-7 text-steel }
+      .checklist > li::before { content: ""; position: absolute; left: 0; top: .62em; width: .45rem; height: .45rem; background: #C96B1B }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="sticky top-0 z-40 border-b border-ink/20 bg-paper">
+    <div class="shell flex min-h-20 flex-wrap items-center justify-between gap-4 py-3">
+      <a href="/index.html" aria-label="ABCD Ingénierie — accueil" class="flex items-center gap-3"><img alt="ABCD Ingénierie" class="block h-16 w-auto md:h-20" src="/photos/abcd-logo.webp"></a>
+      <nav class="hidden flex-wrap items-center gap-x-5 gap-y-2 text-[10px] font-semibold uppercase tracking-[.12em] md:flex" aria-label="Navigation principale">
+        <a class="hover:text-copper" href="/index.html">Accueil</a>
+        <div class="group relative">
+          <button class="flex items-center gap-1 hover:text-copper" aria-expanded="false" aria-haspopup="true">VOUS&nbsp;ÊTES&nbsp;?<br><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></button>
+          <div class="absolute left-0 top-full z-50 hidden w-[28rem] border border-ink/10 bg-paper p-5 group-hover:block group-focus-within:block"><div class="grid grid-cols-2 gap-x-6 gap-y-2">
+            <a class="block py-1 hover:text-copper" href="/architectes-maitres-oeuvre.html">Architecte &amp; maître d’œuvre</a><a class="block py-1 hover:text-copper" href="/entreprises.html">Entreprise</a><a class="block py-1 hover:text-copper" href="/particuliers.html">Particulier</a><a class="block py-1 hover:text-copper" href="/syndics.html">Syndic de Copropriété</a><a class="block py-1 hover:text-copper" href="/judiciaire.html">Judiciaire</a><a class="block py-1 hover:text-copper" href="/secteur-public.html">Secteur public</a>
+          </div></div>
+        </div>
+        <a class="hover:text-copper" href="/nos-expertises.html">Nos expertises</a><a class="hover:text-copper" href="/domaines-intervention.html">Domaines d’intervention</a><a class="hover:text-copper" href="/a-propos.html">Qui sommes-nous ?</a><a class="hover:text-copper" href="/blog/index.html">Blog</a>
+      </nav>
+      <div class="ml-auto hidden shrink-0 items-center gap-3 md:flex"><a class="inline-flex items-center border border-copper bg-copper/10 px-4 py-3 text-sm font-semibold tracking-normal text-ink hover:text-copper" href="tel:+33625054119">+33 6 25 05 41 19</a><a class="button-primary shrink-0" href="/contact.html">Nous contacter, demandez une étude<span aria-hidden="true">↗</span></a></div>
+      <button id="menu-toggle" class="md:hidden" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg></button>
+    </div>
+    <nav id="mobile-nav" class="hidden border-t border-ink/10 px-5 pb-5 pt-3 text-[10px] font-semibold uppercase tracking-[.12em] md:hidden" aria-label="Navigation mobile">
+      <a class="block py-2 hover:text-copper" href="/index.html">Accueil</a><span class="block py-2 text-steel">Vous êtes ?</span><a class="block py-1 pl-4 hover:text-copper" href="/architectes-maitres-oeuvre.html">Architecte &amp; maître d’œuvre</a><a class="block py-1 pl-4 hover:text-copper" href="/entreprises.html">Entreprise</a><a class="block py-1 pl-4 hover:text-copper" href="/particuliers.html">Particulier</a><a class="block py-1 pl-4 hover:text-copper" href="/syndics.html">Syndic de Copropriété</a><a class="block py-1 pl-4 hover:text-copper" href="/judiciaire.html">Judiciaire</a><a class="block py-1 pl-4 hover:text-copper" href="/secteur-public.html">Secteur public</a><a class="block py-2 hover:text-copper" href="/nos-expertises.html">Nos expertises</a><a class="block py-2 hover:text-copper" href="/domaines-intervention.html">Domaines d’intervention</a><a class="block py-2 hover:text-copper" href="/a-propos.html">Qui sommes-nous ?</a><a class="block py-2 hover:text-copper" href="/blog/index.html">Blog</a><a class="my-2 inline-flex border border-copper bg-copper/10 px-3 py-2 text-xs font-semibold tracking-normal text-ink hover:text-copper" href="tel:+33625054119">+33 6 25 05 41 19</a><a class="button-primary mt-3 inline-flex w-full justify-center" href="/contact.html">Nous contacter, demandez une étude<span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <script>
+    const toggle = document.getElementById('menu-toggle');
+    const nav = document.getElementById('mobile-nav');
+    toggle.addEventListener('click', () => {
+      const expanded = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', !expanded);
+      nav.classList.toggle('hidden');
+    });
+  </script>
+
+  <main>
+    <section class="bg-ink py-16 md:py-24"><div class="shell">
+      <p class="eyebrow mb-4">Diagnostics et bonnes pratiques</p>
+      <h1 class="max-w-[24ch] text-4xl font-bold leading-[.98] tracking-[-.06em] text-paper md:text-6xl">Poutre en bois fissurée : que faire ?</h1>
+      <p class="mt-7 max-w-[58ch] text-lg leading-8 text-paper/75">Une fissure apparaît sur une poutre en bois et vous vous demandez si elle est préoccupante ? Sa forme visible ne suffit pas à en déterminer l’origine ni la portée. Voici comment décrire la situation et préparer un avis adapté.</p>
+      <p class="mt-6 text-[10px] font-semibold uppercase tracking-[.12em] text-paper/50">7 décembre 2026 · Article</p>
+    </div></section>
+    <section class="shell pb-4 pt-10"><div class="rail"><div class="rail-head"><p class="eyebrow">À retenir</p></div><div class="rail-body"><ul class="checklist"><li>Une fissure dans le bois est un constat à examiner, pas à elle seule un diagnostic de solidité.</li><li>Sa lecture dépend du type de poutre, de sa géométrie, de ses appuis et du contexte de l’ouvrage.</li><li>Notez son évolution sans la sonder, la reboucher ou modifier la poutre.</li></ul></div></div></section>
+    <article class="py-10 md:py-14"><div class="shell rail"><div class="rail-head"><p class="eyebrow">Lecture</p><p class="mt-4 text-sm leading-6 text-steel">Des repères pour observer prudemment une fissure sur une poutre en bois et transmettre les bonnes informations.</p></div><div class="rail-body">
+      <section><h2 class="text-2xl font-bold leading-tight tracking-[-.04em] md:text-3xl">Que faut-il observer ?</h2><p class="flow mt-4">Depuis un endroit accessible sans danger, repérez l’emplacement de la fissure sur la poutre et décrivez son aspect : orientation, longueur apparente, ouverture visible et proximité d’un appui ou d’un assemblage. Ces observations décrivent ce qui est visible; elles ne permettent pas, seules, d’en déduire la profondeur ou l’effet sur la structure.</p><p class="flow mt-4">Prenez une vue d’ensemble pour situer la poutre, puis des photos rapprochées si elles peuvent être réalisées sans risque. Si vous pouvez le faire sans toucher l’ouvrage, consignez la date et comparez les observations ultérieures depuis le même point de vue. Ne montez pas sur un support instable pour obtenir une meilleure vue.</p></section>
+      <section class="mt-12 border-t border-ink/15 pt-10"><h2 class="text-2xl font-bold leading-tight tracking-[-.04em] md:text-3xl">Une fissure ne suffit pas à conclure</h2><p class="flow mt-4">Le bois peut présenter des fentes ou des fissures dans différents contextes. Leur interprétation dépend notamment de la nature de l’élément — bois massif ou lamellé-collé, par exemple —, de sa position, de ses assemblages et appuis, des charges et de l’état du matériau. Une photographie ne révèle pas nécessairement la profondeur de la fissure ni les éléments masqués autour de la poutre.</p><p class="flow mt-4">L’Agence Qualité Construction consacre une fiche aux charpentes en lamellé-collé et à la fissuration jusqu’à la rupture. Ce sujet spécifique rappelle qu’il faut examiner le contexte de la structure; il ne constitue pas un outil pour diagnostiquer à distance une poutre particulière. <a class="text-ink underline decoration-copper underline-offset-4 hover:text-copper" href="https://qualiteconstruction.com/ressource/fiches-pathologie-batiment/charpentes-lamelle-colle-fissuration-rupture/" target="_blank" rel="noopener noreferrer">Consulter la fiche de l’AQC</a>.</p><div class="callout mt-8"><p class="eyebrow">Prudence</p><p class="mt-4 max-w-[68ch] text-base leading-7 text-steel">Si la fissure semble évoluer rapidement, si un morceau se détache, si la poutre se déplace ou si un bruit inhabituel accompagne le désordre, éloignez-vous de la zone et demandez rapidement l’avis d’un professionnel compétent. En cas de danger immédiat, éloignez les occupants et contactez les services d’urgence. Ne tentez pas de soutenir, renforcer ou réparer la poutre sans évaluation adaptée.</p></div></section>
+      <section class="mt-12 border-t border-ink/15 pt-10"><h2 class="text-2xl font-bold leading-tight tracking-[-.04em] md:text-3xl">Quelles informations préparer ?</h2><ul class="checklist mt-4"><li>La localisation de la poutre et sa fonction connue, si vous la connaissez.</li><li>Des photos d’ensemble et de détail, prises depuis un emplacement sûr.</li><li>La date de découverte et toute évolution constatée.</li><li>Les plans, rapports ou documents de travaux disponibles.</li><li>Les traces éventuelles d’humidité, ainsi que les travaux ou changements d’usage récents connus.</li></ul><p class="flow mt-4">Restez-en aux informations disponibles : il n’est pas nécessaire de sonder le bois ni de retirer un revêtement. Ces éléments aideront à décrire la demande; le périmètre d’un éventuel examen dépendra de l’ouvrage, des accès et de la mission définie.</p></section>
+      <section class="mt-12 border-t border-ink/15 pt-10"><h2 class="text-2xl font-bold leading-tight tracking-[-.04em] md:text-3xl">En bref</h2><p class="flow mt-4">Une fissure visible sur une poutre en bois mérite d’être documentée, mais son apparence seule ne permet pas de dire si elle est bénigne ou préoccupante. Décrivez son emplacement et son évolution, rassemblez les documents utiles et demandez un examen si le désordre évolue ou vous inquiète.</p></section>
+    </div></div></article>
+    <section class="bg-ink py-16 md:py-24"><div class="shell rail"><div class="rail-head"><p class="eyebrow">Contact</p><h2 class="mt-4 text-2xl font-bold leading-tight tracking-[-.04em] text-paper md:text-3xl">Une poutre en bois vous inquiète ?</h2></div><div class="rail-body"><p class="lead text-paper/75">Décrivez les signes observés, leur évolution et les documents disponibles pour préciser les informations utiles à la suite.</p><p class="mt-6 text-base leading-7 text-paper/75"><a href="/contact.html" class="font-semibold text-white underline decoration-copper underline-offset-4 hover:text-copper">Appelez-nous</a> pour échanger sur votre situation.</p></div></div></section>
+  </main>
+</body>
+</html>
